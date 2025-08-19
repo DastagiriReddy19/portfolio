@@ -1,0 +1,67 @@
+<section id="experience" class="experience">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title">Experience</h2>
+      <p class="section-subtitle">My professional journey and key accomplishments</p>
+    </div>
+
+    <div class="experience-content">
+      <div class="experience-timeline">
+        <div class="experience-item" *ngFor="let exp of experiences">
+          <div class="experience-card">
+            <div class="experience-header">
+              <div class="company-info">
+                <h3>{{ exp.position }}</h3>
+                <h4>{{ exp.company }}</h4>
+                <div class="experience-meta">
+                  <span class="period">{{ exp.period }}</span>
+                  <span class="type">{{ exp.type }}</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="experience-body">
+              <p class="description">{{ exp.description }}</p>
+
+              <div class="responsibilities">
+                <h5>Key Responsibilities:</h5>
+                <ul>
+                  <li *ngFor="let responsibility of exp.responsibilities">{{ responsibility }}</li>
+                </ul>
+              </div>
+
+              <div class="technologies">
+                <h5>Technologies Used:</h5>
+                <div class="tech-tags">
+                  <span class="tech-tag" *ngFor="let tech of exp.technologies">{{ tech }}</span>
+                </div>
+              </div>
+
+              <div class="achievements">
+                <h5>Key Achievements:</h5>
+                <ul class="achievement-list">
+                  <li *ngFor="let achievement of exp.achievements">{{ achievement }}</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="skills-section">
+        <h3>Professional Skills</h3>
+        <div class="skills-grid">
+          <div class="skill-item" *ngFor="let skill of skills">
+            <div class="skill-header">
+              <span class="skill-name">{{ skill.name }}</span>
+              <span class="skill-percentage">{{ skill.level }}%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-progress" [style.width.%]="skill.level"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

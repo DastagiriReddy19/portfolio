@@ -1,0 +1,74 @@
+<section id="about" class="about">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title">About Me</h2>
+      <p class="section-subtitle">Get to know more about my background and journey</p>
+    </div>
+
+    <div class="about-content">
+      <div class="about-text">
+        <h3>My Story</h3>
+        <p>
+          I am a highly motivated and detail-oriented B.Tech student specializing in Computer Science Engineering 
+          with a focus on Artificial Intelligence and Machine Learning. My journey in technology began with a 
+          curiosity about how things work and evolved into a passion for creating innovative solutions.
+        </p>
+        <p>
+          During my academic journey, I have developed a strong foundation in algorithms and data structures, 
+          which I apply to solve complex problems. I am eager to contribute to innovative ideas while continuously 
+          enhancing my skills in this rapidly evolving field.
+        </p>
+        <p>
+          My experience as a Full Stack Developer at Simleduco Solutions has given me practical exposure to 
+          real-world development challenges and has strengthened my ability to work in professional team environments.
+        </p>
+
+        <div class="achievements">
+          <h4>Achievements & Certifications</h4>
+          <ul>
+            <li *ngFor="let achievement of achievements">{{ achievement }}</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="education">
+        <h3>Education</h3>
+        <div class="education-timeline">
+          <div class="education-item" *ngFor="let edu of education">
+            <div class="education-content">
+              <div class="education-header">
+                <h4>{{ edu.institution }}</h4>
+                <span class="period">{{ edu.period }}</span>
+              </div>
+              <p class="degree">{{ edu.degree }}</p>
+              <p class="focus">{{ edu.focus }}</p>
+              <div class="grade">
+                <span class="grade-label">Score:</span>
+                <span class="grade-value">{{ edu.cgpa }}</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="stats">
+      <div class="stat-item">
+        <h3>8.27</h3>
+        <p>CGPA</p>
+      </div>
+      <div class="stat-item">
+        <h3>1+</h3>
+        <p>Years Experience</p>
+      </div>
+      <div class="stat-item">
+        <h3>5+</h3>
+        <p>Technologies</p>
+      </div>
+      <div class="stat-item">
+        <h3>2+</h3>
+        <p>Certifications</p>
+      </div>
+    </div>
+  </div>
+</section>
